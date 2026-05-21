@@ -1,0 +1,20 @@
+[project]
+name = "calc-cost-embedding"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "arendsmoritz",email = "moritz.arends@viadee.de"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pypdf (>=6.12.0,<7.0.0)",
+    "tiktoken (>=0.13.0,<0.14.0)",
+    "openai (>=2.37.0,<3.0.0)",
+    "jupyter (>=1.1.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
